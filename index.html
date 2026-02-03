@@ -54,95 +54,24 @@
     </header>
 
     <!-- Main Hero Content -->
-    <main class="relative max-w-[1200px] mx-auto px-6 lg:px-8 pt-8 pb-0">
-        <div class="grid lg:grid-cols-2 gap-12 items-center">
+    <main class="relative max-w-[900px] mx-auto px-6 lg:px-8 pt-8 pb-32">
+        <div class="text-center">
             
-            <!-- Left Column: Text -->
-            <div class="flex flex-col justify-center lg:pr-12 pb-20 lg:pb-32 z-10">
-                <h1 class="font-serif text-[3.5rem] leading-[1.1] lg:text-[4.5rem] text-[#1F1F1F] mb-8">
+            <!-- Centered Content -->
+            <div class="flex flex-col justify-center items-center pb-20 lg:pb-32 z-10">
+                <h1 class="font-serif text-[3.5rem] leading-[1.1] lg:text-[5rem] text-[#1F1F1F] mb-8">
                     Recover revenue<br>
                     from DME exports.
                 </h1>
-                <p class="text-gray-500 text-lg leading-relaxed max-w-md mb-10">
+                <p class="text-gray-500 text-xl leading-relaxed max-w-2xl mb-12">
                     MedFlow Pro transforms complex billing exports into revenue insights via browser-based Python. Zero-server architecture ensures 100% clinic data privacy.
                 </p>
-                <div class="flex flex-wrap gap-4">
+                <div class="flex flex-wrap gap-4 justify-center">
                     <img src="https://placehold.co/140x42/000000/ffffff?text=App+Store" alt="Download on the App Store" class="h-[42px] rounded cursor-pointer hover:opacity-90 transition-opacity">
                     <img src="https://placehold.co/140x42/000000/ffffff?text=Google+Play" alt="Get it on Google Play" class="h-[42px] rounded cursor-pointer hover:opacity-90 transition-opacity">
                 </div>
             </div>
 
-            <!-- Right Column: Phone Mockup -->
-            <div class="relative flex justify-center lg:justify-end items-start h-full min-h-[600px]">
-                
-                <!-- Background Blobs -->
-                <div class="absolute top-20 right-[-20px] w-64 h-64 bg-[#EFEDE6] rounded-full mix-blend-multiply filter blur-sm opacity-80 z-0"></div>
-                <div class="absolute top-[300px] right-[180px] w-80 h-80 bg-[#EFEDE6] rounded-full mix-blend-multiply filter blur-sm opacity-80 z-0"></div>
-                <div class="absolute top-[400px] right-[-40px] w-72 h-72 bg-[#EFEDE6] rounded-full mix-blend-multiply filter blur-sm opacity-80 z-0"></div>
-
-                <!-- Phone Device -->
-                <div class="relative z-20 bg-white border-[10px] border-[#1C1C1E] rounded-[3rem] w-[320px] h-[660px] shadow-2xl overflow-hidden flex flex-col">
-                    
-                    <!-- Dynamic Island / Status Bar -->
-                    <div class="h-12 flex justify-between items-center px-6 pt-2">
-                        <span class="text-xs font-semibold">9:41</span>
-                        <div class="w-24 h-7 bg-[#1C1C1E] rounded-full absolute left-1/2 transform -translate-x-1/2 top-3"></div>
-                        <div class="flex gap-1.5 items-center">
-                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9v-2h2v2zm0-4H9V7h2v5z"/></svg>
-                            <div class="w-5 h-3 border border-gray-800 rounded-[2px] relative"><div class="absolute inset-0.5 bg-gray-800"></div></div>
-                        </div>
-                    </div>
-
-                    <!-- App Content -->
-                    <div class="flex-1 flex flex-col bg-white dot-pattern relative">
-                        <!-- App Header -->
-                        <div class="flex justify-between items-center px-6 py-4">
-                            <img src="https://placehold.co/40x40/8B5CF6/ffffff?text=U" alt="User" class="w-8 h-8 rounded-full border border-gray-200">
-                            <button class="flex items-center gap-1 bg-white border border-gray-200 rounded-full px-3 py-1 shadow-sm text-xs font-semibold">
-                                <span class="w-2 h-2 bg-black rounded-full"></span>
-                                Habits
-                            </button>
-                        </div>
-
-                        <!-- Main Card -->
-                        <div class="mx-4 mt-20 bg-[#F2EFE8] rounded-[2rem] p-8 text-center relative overflow-hidden h-[340px] flex flex-col justify-center items-center shadow-sm">
-                            <!-- Decorative circles inside card -->
-                            <div class="absolute top-[-50px] left-[-50px] w-40 h-40 bg-white opacity-40 rounded-full blur-2xl"></div>
-                            
-                            <h2 class="font-serif text-3xl text-[#1F1F1F] mb-4 leading-tight">Recover your<br>missing revenue</h2>
-                            <p class="text-[#475569] text-xs mb-8 max-w-[160px] mx-auto leading-relaxed">Zero-server analytics. Your data stays in your browser.</p>
-                            
-                            <button class="bg-[#0d9488] hover:bg-[#0f766e] text-white text-xs font-bold py-3 px-6 rounded-full flex items-center gap-1 transition-colors">
-                                Import CSV 
-                                <span class="text-base leading-none ml-1">+</span>
-                            </button>
-                        </div>
-
-                        <!-- Bottom Nav -->
-                        <div class="mt-auto border-t border-gray-100 bg-white pb-6 pt-3 px-8 flex justify-between items-end">
-                            <div class="flex flex-col items-center gap-1">
-                                <div class="w-5 h-5 bg-black rounded-lg"></div>
-                                <span class="text-[10px] font-semibold text-black">Home</span>
-                            </div>
-                            <div class="flex flex-col items-center gap-1 opacity-40">
-                                <div class="flex items-end gap-0.5 h-5">
-                                    <div class="w-1 h-2 bg-black rounded-sm"></div>
-                                    <div class="w-1 h-4 bg-black rounded-sm"></div>
-                                    <div class="w-1 h-3 bg-black rounded-sm"></div>
-                                </div>
-                                <span class="text-[10px] font-medium">Progress</span>
-                            </div>
-                            <div class="flex flex-col items-center gap-1 opacity-40">
-                                <div class="w-5 h-5 bg-gray-400 rounded-sm"></div>
-                                <span class="text-[10px] font-medium">Mindset</span>
-                            </div>
-                        </div>
-                        
-                        <!-- Home Indicator -->
-                        <div class="absolute bottom-1 left-1/2 transform -translate-x-1/2 w-32 h-1 bg-black rounded-full"></div>
-                    </div>
-                </div>
-            </div>
         </div>
     </main>
 
